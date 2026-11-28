@@ -1,0 +1,23 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 反编译产物与样本（不上传）
+*.java
+*.smali
+*.dex
+*.so
+*.apk
+*.jar
+
+# 报告与输出数据（不上传）
+*.md
+!README.md
+report/
+*.txt
+*.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
